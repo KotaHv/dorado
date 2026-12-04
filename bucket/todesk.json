@@ -1,10 +1,10 @@
 {
     "homepage": "https://www.todesk.com/",
     "description": "A unlimited speed multifunctional remote control software",
-    "version": "5.4.0.0",
+    "version": "5.4.1.0",
     "license": "Proprietary",
     "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z",
-    "hash": "003e33fdf96d7a7d6283941384d75395af8c525d8e772f0cfb39668eb0e9afd7",
+    "hash": "c29e0909993e9d4ad9a9b475e7c5509cfcf3d1a95addf8733f10b4cf494f2a3f",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\config.ini\")) {",
         "    New-Item -Force -Path \"$persist_dir\\config.ini\" -ItemType File -Value \"[ConfigInfo]`nautoStart=0\" | Out-Null",
