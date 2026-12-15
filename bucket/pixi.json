@@ -1,12 +1,12 @@
 {
     "homepage": "https://prefix.dev/",
     "description": "Package management made easy",
-    "version": "0.86.0",
+    "version": "0.87.0",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.zip",
-            "hash": "55da369cbc62518294ac73b182edf7f80ac55d9742e87a90ea6166572d61770c"
+            "url": "https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-pc-windows-msvc.zip",
+            "hash": "1228849939ff63824c5747942f3b18afa6d8daca3803eab22e34f7e9a0587420"
         }
     },
     "installer": {
